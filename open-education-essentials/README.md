@@ -80,16 +80,16 @@ Blogging alongside your guide, and knowing when to move to Helios Open Reader.
 
 This guide covers the foundational ideas, practical tools, and real-world examples you need to get started with open educational resources (OER) and open course design.
 
-> [!NOTE]
-> This guide's home page shows a card for each section with the `card-list-sections` card list, and the guide's `_sidebar.md` sets its reading order and its Previous/Next buttons.
+<form action="https://github.com/hibbitts-design/docsify-this-multiple-guides-site/generate" target="_blank">
+  <input type="submit" value="Use this Template on GitHub" style="cursor: pointer;margin-top:12px;padding:6px;width:250px;background-color:var(--color-bg);border:1px solid var(--link-color);border-radius:.25rem;color:var(--link-color);display:inline-block;font-family:system-ui,sans-serif;text-align:center;text-decoration:none;font-size:16px;-webkit-text-size-adjust:none;mso-hide:all;" />
+</form>
 
-Want to learn more? Read this template's [Read Me](https://github.com/hibbitts-design/docsify-this-multiple-guides-site/blob/main/README.md) for how it's put together, including how to add a guide.
+or [create your own with Docsify Site Starter →](https://docsify-site-starter.hibbittsdesign.org/#kind=guide&site=docsify-this ':target=_blank')
 
-> [!TIP]
-> **Reuse this guide**
-> It's licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) – copy it, adapt it and share it, with credit.
+**Docsify-This Template Info**
 
-This work by <a href="#">Your Name</a> is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+- [GitHub Repository](https://github.com/hibbitts-design/docsify-this-multiple-guides-site)
+- [ReadMe](https://github.com/hibbitts-design/docsify-this-multiple-guides-site/blob/main/README.md)
 
 <!-- Hides the sidebar on this page -->
 <style>aside.sidebar, button.sidebar-toggle { display: none !important; } section.content { left: 0 !important; transition: none !important; }</style>
