@@ -80,16 +80,16 @@ Blogging alongside your guide, and knowing when to move to Helios Open Reader.
 
 This guide covers the foundational ideas, practical tools, and real-world examples you need to get started with open educational resources (OER) and open course design.
 
+**Docsify-This Template Info**
+
+- [GitHub Repository](https://github.com/hibbitts-design/docsify-this-multiple-guides-site)
+- [ReadMe](https://github.com/hibbitts-design/docsify-this-multiple-guides-site/blob/main/README.md)
+
 <form action="https://github.com/hibbitts-design/docsify-this-multiple-guides-site/generate" target="_blank">
   <input type="submit" value="Use this Template on GitHub" class="template-button" />
 </form>
 
 or [create your own with Docsify Site Starter →](https://docsify-site-starter.hibbittsdesign.org/#kind=guide&site=docsify-this ':target=_blank')
-
-**Docsify-This Template Info**
-
-- [GitHub Repository](https://github.com/hibbitts-design/docsify-this-multiple-guides-site)
-- [ReadMe](https://github.com/hibbitts-design/docsify-this-multiple-guides-site/blob/main/README.md)
 
 <!-- Hides the sidebar on this page -->
 <style>aside.sidebar, button.sidebar-toggle { display: none !important; } section.content { left: 0 !important; transition: none !important; }</style>
